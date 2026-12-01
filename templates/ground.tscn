@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://d0ksfgxswpnaf"]
+
+[ext_resource type="Material" uid="uid://morh7bsny617" path="res://assets/Materials/BreadOffWhite.tres" id="1_lp1ae"]
+[ext_resource type="PlaneMesh" uid="uid://dgsyavnj74p6h" path="res://assets/Models/plane.tres" id="2_owsgg"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_tbgi4"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[node name="Ground" type="MeshInstance3D" unique_id=159720596]
+transform = Transform3D(2456.5186, 0, 0, 0, 0.99407005, 0, 0, 0, 2456.5186, 0, 0, 0)
+material_override = ExtResource("1_lp1ae")
+mesh = ExtResource("2_owsgg")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1912317697]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1938094796]
+shape = SubResource("ConcavePolygonShape3D_tbgi4")

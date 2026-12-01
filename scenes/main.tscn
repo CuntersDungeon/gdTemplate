@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://8im3it8gs7dq"]
+
+[ext_resource type="Script" uid="uid://deb4dixq75q3o" path="res://scripts/pController.gd" id="1_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://d0ksfgxswpnaf" path="res://templates/ground.tscn" id="3_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://bk3i73m5egqqn" path="res://templates/box.res" id="5_tbgi4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tbgi4"]
+height = 2.196289
+
+[node name="Node3D" type="Node3D" unique_id=580950431]
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1458107789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3601456, 0)
+script = ExtResource("1_tbgi4")
+
+[node name="PlayerCamera" type="Camera3D" parent="Player" unique_id=1940776088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92421985, 0)
+fov = 68.4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1118935384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033565998, 0.17209935, 0.1444056)
+shape = SubResource("CapsuleShape3D_tbgi4")
+
+[node name="Ground" parent="." unique_id=159720596 instance=ExtResource("3_jyhfs")]
+transform = Transform3D(2456.5186, 0, 0, 0, 0.99407005, 0, 0, 0, 2456.5186, 0, -1, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=864365742]
+transform = Transform3D(0.73701876, 0.39762732, -0.54653084, 0, 0.8086303, 0.5883172, 0.6758723, -0.4336008, 0.5959757, -5.838377, 6.3170633, 5.193256)
+current = true
+
+[node name="Box" parent="." unique_id=1621436904 instance=ExtResource("5_tbgi4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2570171, 0, -6.9824085)
