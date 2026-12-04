@@ -25,6 +25,7 @@ shape = SubResource("CapsuleShape3D_tbgi4")
 
 [node name="Ground" parent="." unique_id=159720596 instance=ExtResource("3_jyhfs")]
 transform = Transform3D(2456.5186, 0, 0, 0, 0.99407005, 0, 0, 0, 2456.5186, 0, -1, 0)
+metadata/_edit_lock_ = true
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=864365742]
 transform = Transform3D(0.73701876, 0.39762732, -0.54653084, 0, 0.8086303, 0.5883172, 0.6758723, -0.4336008, 0.5959757, -5.838377, 6.3170633, 5.193256)
